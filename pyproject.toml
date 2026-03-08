@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alphax_mis_designer"
+version = "8.1.0"
+description = "AlphaX MIS Studio for ERPNext"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Neotec / AlphaX" }
+]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["alphax_mis_designer*"]
